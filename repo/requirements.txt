@@ -1,0 +1,6 @@
+pypdf
+scikit-learn
+numpy
+# Prebuilt CPU wheel (avoids a long source build):
+#   pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+llama-cpp-python
